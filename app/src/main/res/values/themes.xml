@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FocusLock" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0F17</item>
+        <item name="android:statusBarColor">#0B0F17</item>
+        <item name="android:navigationBarColor">#131926</item>
+    </style>
+
+    <style name="Theme.FocusLock.Overlay" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0F17</item>
+        <item name="android:statusBarColor">#0B0F17</item>
+        <item name="android:navigationBarColor">#0B0F17</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

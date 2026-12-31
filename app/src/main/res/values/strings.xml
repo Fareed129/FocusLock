@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_service_label">FocusLock App Blocker</string>
+    <string name="accessibility_service_description">Detects when a blocked app opens so FocusLock can enforce your schedule, daily usage limit, and instant blocks immediately.</string>
+    <string name="device_admin_description">Protects FocusLock from casual uninstallation while a 1-week commitment lock is active.</string>
+</resources>

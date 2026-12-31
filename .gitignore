@@ -1,0 +1,27 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+local.properties
+output-metadata.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Keystores & secrets (never commit signing keys!)
+*.jks
+*.keystore
+keystore.properties
+
+# Local built APKs (upload APKs to GitHub Releases instead of committing binaries)
+*.apk
+*.aab
